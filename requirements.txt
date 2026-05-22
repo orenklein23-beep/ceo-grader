@@ -1,0 +1,8 @@
+streamlit
+yfinance
+pandas
+plotly
+groq
+python-dotenv
+requests
+beautifulsoup4
